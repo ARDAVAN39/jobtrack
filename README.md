@@ -62,7 +62,7 @@ flowchart LR
 ```
 
 ```
-backend/    Spring Boot 3.5, Java 21
+backend/    Spring Boot 4.1, Java 21
   auth/          registration, login, token issuing
   applications/  the domain: entity, status history, search, stats
   config/        security, JWT settings, clock
@@ -161,7 +161,7 @@ CI also builds the Docker images, starts the whole stack and runs
 
 ## Tech stack
 
-Java 21 · Spring Boot 3.5 · Spring Security (OAuth2 resource server, JWT) · Spring Data JPA ·
+Java 21 · Spring Boot 4.1 · Spring Security (OAuth2 resource server, JWT) · Spring Data JPA ·
 Hibernate · MySQL 8.4 · Flyway · React 19 · TypeScript · Vite · TanStack Query · React Router ·
 Vitest · Testing Library · Testcontainers · nginx · Docker · GitHub Actions
 
